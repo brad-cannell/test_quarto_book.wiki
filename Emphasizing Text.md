@@ -1,21 +1,28 @@
-# Welcome to the Test Quarto Book wiki!
+# Emphasizing Text
 
 <!-- Formatting.md is generated from Formatting.qmd Please edit that file -->
-
-# Emphasizing Text
 
 Use the following conventions to emphasize keywords, concepts, code
 snippets, and other words or phrases that need to stand out or be
 emphasized.
 
-## Application names
+- [Application names](#application-names)
+- [Keywords](#keywords)
+- [R Code](#r-Code)
+- [R Package Names](#r-package-names)
+- [Clickable Operations in
+  Applications](#clickable-operations-in-applications)
+- [File Paths](#file-paths)
+- [File and Folder Names](#file-and-folder-names)
+
+# Application names
 
 Capitalize the names of applications.
 
 - **Do this**: Microsoft Word, RStudio.
 - **Do not do this**: microsoft word, rstudio.
 
-## Keywords
+# Keywords
 
 [Hyperlink](#keywords) a keyword or phrase if it is a keyword or phrase
 that we would want to define in the
@@ -43,7 +50,7 @@ designed to make words stand out, only one at a time is necessary.”
 - **Do not do this**: We do NOT want to coerce participants into signing
   the consent form.
 
-## R Code
+# R Code
 
 Snippets of programming code should be surrounded by backticks. This
 matches the style convention used by many popular programming websites
@@ -60,7 +67,7 @@ name with the double colon syntax. This
 - **Do not do this**: dplyr::select(), **dplyr::select()**,
   *dplyr::select()*, “dplyr::select()”, min()
 
-## R Package Names
+# R Package Names
 
 R package names should be surround by backticks when they are mentioned
 in the text. The exception is base R.
@@ -68,7 +75,7 @@ in the text. The exception is base R.
 - **Do this**: `dplyr`, base R.
 - **Do not do this**: dplyr, **dplyr**, `base R`.
 
-## Clickable Operations in Applications
+# Clickable Operations in Applications
 
 In some of the applications we use, clickable steps or operations serve
 the same function as programming code. For example, in Microsoft word,
@@ -84,7 +91,7 @@ If it does, consider using the tooltip as its name.
 - **Do this**: Click the `Find/Replace` button in RStudio.
 - **Do not do this**: Click the **Find/Replace** button in RStudio.
 
-## File Paths
+# File Paths
 
 All file paths should be surround by backticks when they are mentioned
 in the text.
@@ -93,7 +100,7 @@ in the text.
 - **Do not do this**:
   “/Users/bradcannell/Desktop/NTRHD/my_study_data.csv”.
 
-## File/Folder Names
+# File and Folder Names
 
 All file paths should be surround by backticks when they are mentioned
 in the text.
