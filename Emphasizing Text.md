@@ -1,4 +1,3 @@
-# Emphasizing Text
 
 <!-- Formatting.md is generated from Formatting.qmd Please edit that file -->
 
